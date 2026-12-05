@@ -18,7 +18,7 @@ const approvalSchema = new mongoose.Schema({
         required: true
     }
 
-})
+},{ timestamps: true })
 
 module.exports = mongoose.model('Approval', approvalSchema)
 
