@@ -1,4 +1,4 @@
-const { default: mongoose } = require("mongoose");
+const {mongoose} = require("mongoose");
 
 const resultSchema = mongoose.Schema({
         User: {
@@ -10,7 +10,7 @@ const resultSchema = mongoose.Schema({
     
         quiz: {
             type: mongoose.Schema.Types.ObjectId,
-            ref: 'Quiz'
+            ref: 'correctAnswers'
         },
 
         score: Number
