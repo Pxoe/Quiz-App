@@ -1,13 +1,12 @@
+
 const mongoose = require('mongoose')
 
 const adminSchema = new mongoose.Schema({
     title: String,
-    type: mongoose.Schema.Types.ObjectId,
-    ref: Question
-})
+    question: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "Question"
+    }
+}, { timestamps: true })
 
-
-
-
-
-module.exports = mongoose.model('', a)
+module.exports = mongoose.model('Admin', adminSchema)
